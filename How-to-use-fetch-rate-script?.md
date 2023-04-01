@@ -2,7 +2,7 @@
 
 > `cd ~ && git clone https://github.com/tmsundaram/bash-scripts.git`
 
-2. Set KEY_FILE, EMAIL_FROM & EMAIL_TO attributes.
+2. Set KEY_FILE, EMAIL_FROM_NAME, EMAIL_FROM_ID & EMAIL_TO attributes.
 
 > `vi ~/bash-scripts/trading_fetch_rate/fetch_rate.sh`
 
