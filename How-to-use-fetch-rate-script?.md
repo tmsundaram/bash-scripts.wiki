@@ -11,7 +11,7 @@
 
 3. Install prerequisite libraries
 
-`apt install bc mailx`
+> `apt install bc mailx`
 
 4. Set cron job at desired interval. For example
 
